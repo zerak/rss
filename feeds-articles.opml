@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>币圈 &amp; 投资 RSS · 文章源 (46)</title>
+    <dateCreated>Mon, 13 Jul 2026 00:00:00 GMT</dateCreated>
+    <ownerName>zerak</ownerName>
+  </head>
+  <body>
+    <outline text="🪙 Crypto 新闻" title="🪙 Crypto 新闻">
+      <outline type="rss" text="CoinDesk" title="CoinDesk" description="突发最快" xmlUrl="https://www.coindesk.com/arc/outboundfeeds/rss" htmlUrl="https://www.coindesk.com"/>
+      <outline type="rss" text="CoinTelegraph" title="CoinTelegraph" description="覆盖最广" xmlUrl="https://cointelegraph.com/rss" htmlUrl="https://cointelegraph.com"/>
+      <outline type="rss" text="Decrypt" title="Decrypt" description="写得最好懂" xmlUrl="https://decrypt.co/feed" htmlUrl="https://decrypt.co"/>
+      <outline type="rss" text="The Block" title="The Block" description="数据驱动，机构视角" xmlUrl="https://www.theblock.co/rss.xml" htmlUrl="https://www.theblock.co"/>
+    </outline>
+    <outline text="📊 Crypto 数据与研究" title="📊 Crypto 数据与研究">
+      <outline type="rss" text="Glassnode Insights" title="Glassnode Insights" description="链上数据标杆" xmlUrl="https://insights.glassnode.com/rss/" htmlUrl="https://insights.glassnode.com"/>
+      <outline type="rss" text="Messari" title="Messari" description="项目评级和赛道研究" xmlUrl="https://messari.io/rss" htmlUrl="https://messari.io"/>
+      <outline type="rss" text="Chainalysis" title="Chainalysis" description="链上安全与合规" xmlUrl="https://blog.chainalysis.com/reports/feed/" htmlUrl="https://blog.chainalysis.com"/>
+      <outline type="rss" text="Coin Metrics" title="Coin Metrics" description="量化指标和网络健康度" xmlUrl="https://coinmetrics.substack.com/feed" htmlUrl="https://coinmetrics.substack.com"/>
+      <outline type="rss" text="Deribit Insights" title="Deribit Insights" description="衍生品深度分析" xmlUrl="https://insights.deribit.com/feed/" htmlUrl="https://insights.deribit.com"/>
+      <outline type="rss" text="a16z Crypto" title="a16z Crypto" description="顶级 VC 赛道判断" xmlUrl="https://a16zcrypto.substack.com/feed" htmlUrl="https://a16zcrypto.substack.com"/>
+      <outline type="rss" text="The Daily Gwei" title="The Daily Gwei" description="ETH 生态日更" xmlUrl="https://thedailygwei.substack.com/feed" htmlUrl="https://thedailygwei.substack.com"/>
+    </outline>
+    <outline text="🧠 Crypto 思想家" title="🧠 Crypto 思想家">
+      <outline type="rss" text="Arthur Hayes" title="Arthur Hayes" description="宏观叙事最强" xmlUrl="https://cryptohayes.medium.com/feed" htmlUrl="https://cryptohayes.medium.com"/>
+      <outline type="rss" text="Vitalik Buterin" title="Vitalik Buterin" description="技术哲学" xmlUrl="https://vitalik.eth.limo/feed.xml" htmlUrl="https://vitalik.eth.limo"/>
+      <outline type="rss" text="Lyn Alden" title="Lyn Alden" description="BTC 长期论述" xmlUrl="https://www.lynalden.com/feed/" htmlUrl="https://www.lynalden.com"/>
+      <outline type="rss" text="Zeneca" title="Zeneca" description="Crypto 投资思考，洞察力极强" xmlUrl="https://www.zeneca.xyz/feed" htmlUrl="https://www.zeneca.xyz"/>
+      <outline type="rss" text="Cobie" title="Cobie" description="顶级交易员，对手盘思维" xmlUrl="https://cobie.substack.com/feed" htmlUrl="https://cobie.substack.com"/>
+      <outline type="rss" text="Bitcoin Optech" title="Bitcoin Optech" description="BTC 技术开发周报" xmlUrl="https://bitcoinops.org/feed.xml" htmlUrl="https://bitcoinops.org"/>
+    </outline>
+    <outline text="🏗️ Crypto 基础设施" title="🏗️ Crypto 基础设施">
+      <outline type="rss" text="EigenLayer Blog" title="EigenLayer Blog" description="再质押赛道先锋" xmlUrl="https://www.blog.eigenlayer.xyz/rss/" htmlUrl="https://www.blog.eigenlayer.xyz"/>
+      <outline type="rss" text="Flashbots" title="Flashbots" description="MEV 和区块空间" xmlUrl="https://writings.flashbots.net/rss.xml" htmlUrl="https://writings.flashbots.net"/>
+      <outline type="rss" text="Ethereum Research" title="Ethereum Research" description="ETH 技术前沿" xmlUrl="https://ethresear.ch/latest.rss" htmlUrl="https://ethresear.ch"/>
+      <outline type="rss" text="r/cardano" title="r/cardano" description="Cardano 社区讨论，治理、技术、生态一手信息" xmlUrl="https://old.reddit.com/r/cardano/.rss" htmlUrl="https://old.reddit.com/r/cardano/"/>
+    </outline>
+    <outline text="🏦 机构视角" title="🏦 机构视角">
+      <outline type="rss" text="Pantera Capital" title="Pantera Capital" description="最早的 Crypto 基金之一" xmlUrl="https://panteracapital.com/blockchain-letter/feed/" htmlUrl="https://panteracapital.com"/>
+      <outline type="rss" text="Placeholder VC" title="Placeholder VC" description="Fat Protocol 理论出处" xmlUrl="https://www.placeholder.vc/blog?format=rss" htmlUrl="https://www.placeholder.vc"/>
+      <outline type="rss" text="Cardano Forum" title="Cardano Forum" description="重仓生态，治理讨论必看" xmlUrl="https://forum.cardano.org/latest.rss" htmlUrl="https://forum.cardano.org"/>
+    </outline>
+    <outline text="🤖 AI / 科技" title="🤖 AI / 科技">
+      <outline type="rss" text="TechCrunch AI" title="TechCrunch AI" description="AI 赛道报道最全" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com"/>
+      <outline type="rss" text="Ars Technica" title="Ars Technica" description="技术深度，不追热点" xmlUrl="https://feeds.arstechnica.com/arstechnica/features" htmlUrl="https://arstechnica.com"/>
+      <outline type="rss" text="Latent Space" title="Latent Space" description="AI 工程实战，最深的技术 newsletter" xmlUrl="https://www.latent.space/feed" htmlUrl="https://www.latent.space"/>
+    </outline>
+    <outline text="✍️ 独立博客" title="✍️ 独立博客">
+      <outline type="rss" text="Paul Graham" title="Paul Graham" description="YC 创始人，创业圣经" xmlUrl="http://www.aaronsw.com/2002/feeds/pgessays.rss" htmlUrl="http://www.paulgraham.com"/>
+      <outline type="rss" text="Simon Willison" title="Simon Willison" description="AI 工具实践第一人" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net"/>
+      <outline type="rss" text="Julia Evans" title="Julia Evans" description="把复杂技术讲清楚的天才" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca"/>
+      <outline type="rss" text="Gwern" title="Gwern" description="最硬核的独立研究者" xmlUrl="https://gwern.substack.com/feed" htmlUrl="https://gwern.net"/>
+      <outline type="rss" text="Naval Ravikant" title="Naval Ravikant" description="财富与幸福的哲学" xmlUrl="https://nav.al/feed" htmlUrl="https://nav.al"/>
+      <outline type="rss" text="Antirez" title="Antirez" description="Redis 作者，编程美学" xmlUrl="http://antirez.com/rss" htmlUrl="http://antirez.com"/>
+      <outline type="rss" text="George Hotz" title="George Hotz" description="comma.ai 创始人，黑客精神" xmlUrl="https://geohot.github.io/blog/feed.xml" htmlUrl="https://geohot.github.io/blog/"/>
+      <outline type="rss" text="Mitchell Hashimoto" title="Mitchell Hashimoto" description="HashiCorp 创始人，系统设计" xmlUrl="https://mitchellh.com/feed.xml" htmlUrl="https://mitchellh.com"/>
+      <outline type="rss" text="Dan Abramov" title="Dan Abramov" description="React 核心作者" xmlUrl="https://overreacted.io/rss.xml" htmlUrl="https://overreacted.io"/>
+      <outline type="rss" text="Matklad" title="Matklad" description="Rust 编译器开发者" xmlUrl="https://matklad.github.io/feed.xml" htmlUrl="https://matklad.github.io"/>
+    </outline>
+    <outline text="📈 宏观经济" title="📈 宏观经济">
+      <outline type="rss" text="Noahpinion" title="Noahpinion" description="经济学 + 地缘政治" xmlUrl="https://noahpinion.substack.com/feed" htmlUrl="https://noahpinion.substack.com"/>
+      <outline type="rss" text="World Gold Council" title="World Gold Council" description="黄金市场权威，宏观对冲必读" xmlUrl="https://www.gold.org/rss.xml" htmlUrl="https://www.gold.org"/>
+      <outline type="rss" text="Raoul Pal (Real Vision)" title="Raoul Pal (Real Vision)" description="宏观 × Crypto，周期判断" xmlUrl="https://www.realvision.com/blog/feed" htmlUrl="https://www.realvision.com"/>
+    </outline>
+    <outline text="🛠️ 产品与增长" title="🛠️ 产品与增长">
+      <outline type="rss" text="Lenny Rachitsky" title="Lenny Rachitsky" description="硅谷产品圈必读" xmlUrl="https://www.lennysnewsletter.com/feed" htmlUrl="https://www.lennysnewsletter.com"/>
+    </outline>
+    <outline text="🌐 综合发现" title="🌐 综合发现">
+      <outline type="rss" text="Hacker News" title="Hacker News" description="技术圈的广场" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com"/>
+      <outline type="rss" text="Product Hunt" title="Product Hunt" description="新产品发现" xmlUrl="https://www.producthunt.com/feed" htmlUrl="https://www.producthunt.com"/>
+    </outline>
+    <outline text="🇨🇳 中文 · 文章" title="🇨🇳 中文 · 文章">
+      <outline type="rss" text="吴说区块链" title="吴说区块链" description="中文 Crypto 深度第一" xmlUrl="https://wublock.substack.com/feed" htmlUrl="https://wublock.substack.com"/>
+      <outline type="rss" text="36氪" title="36氪" description="科技创业全覆盖" xmlUrl="https://36kr.com/feed" htmlUrl="https://36kr.com"/>
+      <outline type="rss" text="少数派" title="少数派" description="数字生活和效率工具" xmlUrl="https://sspai.com/feed" htmlUrl="https://sspai.com"/>
+    </outline>
+  </body>
+</opml>

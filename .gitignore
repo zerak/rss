@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+state.json
+digest*.html
+*.pyc
+.DS_Store
+
+.idea/

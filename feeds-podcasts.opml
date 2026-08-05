@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>播客源 (14)</title>
+    <dateCreated>Mon, 13 Jul 2026 00:00:00 GMT</dateCreated>
+    <ownerName>zerak</ownerName>
+  </head>
+  <body>
+    <outline text="🎙️ 英文播客" title="🎙️ 英文播客">
+      <outline type="rss" text="All-In Podcast" title="All-In Podcast" description="四个硅谷大佬聊时事" xmlUrl="https://rss.libsyn.com/shows/254861/destinations/1928300.xml" htmlUrl="https://allinpodcast.co"/>
+      <outline type="rss" text="Lex Fridman" title="Lex Fridman" description="深度长对话" xmlUrl="https://lexfridman.com/feed/podcast/" htmlUrl="https://lexfridman.com"/>
+      <outline type="rss" text="What Bitcoin Did" title="What Bitcoin Did" description="BTC 专题" xmlUrl="https://www.whatbitcoindid.com/podcast?format=rss" htmlUrl="https://www.whatbitcoindid.com"/>
+      <outline type="rss" text="Dwarkesh Patel" title="Dwarkesh Patel" description="AI × 历史" xmlUrl="https://www.dwarkeshpatel.com/feed" htmlUrl="https://www.dwarkeshpatel.com"/>
+    </outline>
+    <outline text="🎙️ 中文播客" title="🎙️ 中文播客">
+      <outline type="rss" text="疯投圈" title="疯投圈" description="商业和消费投资" xmlUrl="https://crazy.capital/feed" htmlUrl="https://crazy.capital"/>
+      <outline type="rss" text="硅谷101" title="硅谷101" description="AI 和硅谷一手信息" xmlUrl="https://podwise.ai/feed/podcasts/14736/rss.xml" htmlUrl="https://podwise.ai"/>
+      <outline type="rss" text="OnBoard!" title="OnBoard!" description="创投圈深度对话" xmlUrl="https://podwise.ai/feed/podcasts/15282/rss.xml" htmlUrl="https://podwise.ai"/>
+      <outline type="rss" text="三五环" title="三五环" description="刘飞，产品经理的商业观察" xmlUrl="https://podwise.ai/feed/podcasts/14834/rss.xml" htmlUrl="https://podwise.ai"/>
+      <outline type="rss" text="铜镜" title="铜镜" description="科技与社会" xmlUrl="https://podwise.ai/feed/podcasts/14947/rss.xml" htmlUrl="https://podwise.ai"/>
+      <outline type="rss" text="面基" title="面基" description="创业者真实对话" xmlUrl="https://feed.xyzfm.space/6hpdgggtxpxb" htmlUrl="https://www.xiaoyuzhoufm.com"/>
+      <outline type="rss" text="无人知晓" title="无人知晓" description="孟岩，个人成长和投资" xmlUrl="https://feed.xyzfm.space/ypn9dydpbxpc" htmlUrl="https://www.xiaoyuzhoufm.com"/>
+      <outline type="rss" text="得意忘形" title="得意忘形" description="张潇雨，哲学与生活" xmlUrl="https://feed.xyzfm.space/klaak6nmc3ux" htmlUrl="https://www.xiaoyuzhoufm.com"/>
+      <outline type="rss" text="Day1Global" title="Day1Global" description="Web3 + 数字游民" xmlUrl="https://feed.xyzfm.space/xveqvuynyq4r" htmlUrl="https://www.xiaoyuzhoufm.com"/>
+      <outline type="rss" text="罗永浩的十字路口" title="罗永浩的十字路口" description="创业老炮的真话" xmlUrl="https://feed.xyzfm.space/wmnkvmrpwuww" htmlUrl="https://www.xiaoyuzhoufm.com"/>
+    </outline>
+  </body>
+</opml>

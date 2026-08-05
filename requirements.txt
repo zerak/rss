@@ -1,0 +1,3 @@
+feedparser>=6.0.11
+anthropic>=0.40.0
+certifi>=2024.2.2
